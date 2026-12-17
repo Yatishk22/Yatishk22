@@ -99,16 +99,6 @@ LLM-powered application that converts natural language into optimized SQL querie
 
 ---
 
-## 📚 Currently Learning
-
-- 🤖 Multi-Agent Systems
-- 🔗 Model Context Protocol (MCP)
-- 🧠 Advanced RAG Architectures
-- ⚡ AI Agent Frameworks
-- 🚀 MLOps & AI Deployment
-
----
-
 ## 🌐 Connect With Me
 
 <p align="left">
